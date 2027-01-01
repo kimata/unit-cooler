@@ -63,7 +63,7 @@ build-react:
 
     needs: []
 
-    image: node:24.18@sha256:19cd848a0e073d34bd8cd5545a1b6b4d28489b3e3b607366621ced442bd5f6b4
+    image: node:24.24@sha256:94e2ee3f505eff24c7ce2b866a6df9285f9652c42c9beefd1070ec3effc13e1f
 
     variables:
         # NOTE: vite 等がバンドルに埋め込むビルド日時を決定論的にする
